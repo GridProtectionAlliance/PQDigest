@@ -156,19 +156,19 @@ const PQDigest: React.FunctionComponent = () => {
             }
             AllowCollapsed={true}
         >
-            <Page Name={'Home'} Label={'Home'} Icon={<img style={{ maxHeight: 36 }} src={`${homePath}Image/home.png`} />}>
+            <Page Name={'Home'} Label={'Home'} Icon={<span style={{ marginRight: 10 }}><ReactIcons.House /></span>}>
                 <Home />
             </Page>
-            <Page Name={'Trending'} Label={'Trending'} Icon={<img style={{ height: 36 }} src={`${homePath}Image/trending.png`} />}>
+            <Page Name={'Trending'} Label={'Trending'} Icon={<span style={{ marginRight: 10 }}><ReactIcons.LineChart /></span>}>
                 <Trending />
             </Page>
-            <Page Name={'EventSearch'} Label={'Find Events'} Icon={<img style={{ height: 36 }} src={`${homePath}Image/search.png`} />}>
+            <Page Name={'EventSearch'} Label={'Find Events'} Icon={<span style={{ marginRight: 10 }}><ReactIcons.MagnifyingGlass /></span>}>
                 <EventSearch />
             </Page>
-            <Page Name={'Lightning'} Label={'Lightning'} Icon={<img style={{ height: 36 }} src={`${homePath}Image/lightning.png`} />}>
+            <Page Name={'Lightning'} Label={'Lightning'} Icon={<span style={{ marginRight: 10 }}><ReactIcons.LightningCloud /></span>}>
                 <Lightning />
             </Page>
-            <Page Name={'MeterAvailability'} Label={'Meter Availability'} Icon={<img style={{ height: 36 }} src={`${homePath}Image/availability.png`} />}>
+            <Page Name={'MeterAvailability'} Label={'Meter Availability'} Icon={<span style={{ marginRight: 10 }}><ReactIcons.List /></span>}>
                 <MeterAvailability />
             </Page>
             <Page Name={'WaveformViewer'}>

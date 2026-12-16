@@ -37,7 +37,7 @@ export const NoDataIcon = () => (
     <div style={iconContainerStyle}>
         <div style={{ width: '250px' }}>
             <div style={{ width: '5em', margin: 'auto' }}>
-                <i className="fa fa-exclamation-triangle fa-5x"></i>
+                <ReactIcons.Warning Size={'5rem'} />
             </div>
             <p style={{ textAlign: 'center' }}>No Data Available</p>
         </div>
